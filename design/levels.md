@@ -1,6 +1,6 @@
 # 关卡设计
 
-[返回项目](../README.md) · [地图手稿摘页](../evidence/map-sketches.md) · [规则系统](systems.md)
+[返回项目](../README.md) · [完整地图图集](../evidence/map-sketches.md) · [规则系统](systems.md)
 
 ## 从规则到地图
 
